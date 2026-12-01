@@ -16,7 +16,7 @@
     "rank_label": "R4",
     "power": 50972384,
     "avatar_url": "/static/avatars/head_90002.png",
-    "counter": 1,
+    "counter": 2,
     "last_driven": "2026-12-01"
   },
   {
@@ -26,8 +26,8 @@
     "rank_label": "R3",
     "power": 47488474,
     "avatar_url": "/static/avatars/head_90002.png",
-    "counter": 0,
-    "last_driven": null
+    "counter": 1,
+    "last_driven": "2026-11-27"
   },
   {
     "uid": "274708046096",
@@ -36,8 +36,8 @@
     "rank_label": "R3",
     "power": 40180191,
     "avatar_url": "/static/avatars/head_90001.png",
-    "counter": 1,
-    "last_driven": "2026-11-25"
+    "counter": 0,
+    "last_driven": null
   },
   {
     "uid": "272938926352",
@@ -47,7 +47,7 @@
     "power": 38841466,
     "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_272938926352_1793485228782.jpg",
     "counter": 1,
-    "last_driven": "2026-11-28"
+    "last_driven": "2026-11-26"
   },
   {
     "uid": "273327210768",
@@ -56,8 +56,8 @@
     "rank_label": "R3",
     "power": 37119847,
     "avatar_url": "/static/avatars/head_90001.png",
-    "counter": 0,
-    "last_driven": null
+    "counter": 1,
+    "last_driven": "2026-11-23"
   },
   {
     "uid": "274899763472",
@@ -76,8 +76,8 @@
     "rank_label": "R4",
     "power": 34545217,
     "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_272952475920_1795545672003.jpg",
-    "counter": 0,
-    "last_driven": null
+    "counter": 1,
+    "last_driven": "2026-11-22"
   },
   {
     "uid": "272784654608",
@@ -86,8 +86,8 @@
     "rank_label": "R5",
     "power": 32828737,
     "avatar_url": "/static/avatars/head_90001.png",
-    "counter": 0,
-    "last_driven": null
+    "counter": 1,
+    "last_driven": "2026-11-25"
   },
   {
     "uid": "274889400592",
@@ -106,8 +106,8 @@
     "rank_label": "R4 · Diplomat",
     "power": 30746423,
     "avatar_url": "/static/avatars/head_90002.png",
-    "counter": 0,
-    "last_driven": null
+    "counter": 1,
+    "last_driven": "2026-11-18"
   },
   {
     "uid": "273274650896",
@@ -126,8 +126,8 @@
     "rank_label": "R3",
     "power": 26506117,
     "avatar_url": "/static/avatars/head_90001.png",
-    "counter": 0,
-    "last_driven": null
+    "counter": 1,
+    "last_driven": "2026-11-24"
   },
   {
     "uid": "274845925648",
@@ -136,8 +136,8 @@
     "rank_label": "R3",
     "power": 23519459,
     "avatar_url": "/static/avatars/head_90001.png",
-    "counter": 0,
-    "last_driven": null
+    "counter": 1,
+    "last_driven": "2026-11-28"
   },
   {
     "uid": "274880651536",
@@ -146,8 +146,8 @@
     "rank_label": "R3",
     "power": 23474174,
     "avatar_url": "/static/avatars/head_90001.png",
-    "counter": 0,
-    "last_driven": null
+    "counter": 1,
+    "last_driven": "2026-11-21"
   },
   {
     "uid": "272878747920",
@@ -156,8 +156,8 @@
     "rank_label": "R3",
     "power": 22192683,
     "avatar_url": "/static/avatars/head_90001.png",
-    "counter": 0,
-    "last_driven": null
+    "counter": 1,
+    "last_driven": "2026-11-19"
   },
   {
     "uid": "272920011024",
@@ -166,8 +166,8 @@
     "rank_label": "R3",
     "power": 21770447,
     "avatar_url": "/static/avatars/head_90001.png",
-    "counter": 1,
-    "last_driven": "2026-11-25"
+    "counter": 0,
+    "last_driven": null
   },
   {
     "uid": "272790552848",
@@ -177,7 +177,7 @@
     "power": 20961185,
     "avatar_url": "/static/avatars/head_90001.png",
     "counter": 1,
-    "last_driven": "2026-11-26"
+    "last_driven": "2026-11-14"
   },
   {
     "uid": "274428543248",
@@ -187,7 +187,7 @@
     "power": 20705151,
     "avatar_url": "/static/avatars/head_90001.png",
     "counter": 1,
-    "last_driven": "2026-11-29"
+    "last_driven": "2026-11-30"
   },
   {
     "uid": "272856547600",
@@ -196,8 +196,8 @@
     "rank_label": "R3",
     "power": 18972477,
     "avatar_url": "/static/avatars/head_90002.png",
-    "counter": 0,
-    "last_driven": null
+    "counter": 1,
+    "last_driven": "2026-11-20"
   },
   {
     "uid": "376428044560",
@@ -207,7 +207,7 @@
     "power": 17047416,
     "avatar_url": "/static/avatars/head_90001.png",
     "counter": 1,
-    "last_driven": "2026-11-30"
+    "last_driven": "2026-11-29"
   },
   {
     "uid": "274970272016",
@@ -217,7 +217,7 @@
     "power": 15242357,
     "avatar_url": "/static/avatars/head_90002.png",
     "counter": 1,
-    "last_driven": "2026-11-26"
+    "last_driven": "2026-11-17"
   },
   {
     "uid": "274471469328",
@@ -227,7 +227,7 @@
     "power": 14347139,
     "avatar_url": "/static/avatars/head_90001.png",
     "counter": 1,
-    "last_driven": "2026-11-26"
+    "last_driven": "2026-11-16"
   },
   {
     "uid": "273325973776",
