@@ -228,10 +228,10 @@ function updateEventBanner() {
 
   // Freitag 18:00 bis Samstag 03:00
   if ((day === 5 && minutes >= 18 * 60) || (day === 6 && minutes < 3 * 60)) {
-    text = "⚠️ Königreich-Kampf beginnt morgen, Schild aktivieren!";
+    text = "⚠️ Königreich-Kampf beginnt morgen ⚠️\n Schild aktivieren!";
   // Samstag 03:00 bis Sonntag 03:00
   } else if ((day === 2 && minutes >= 3 * 60) || (day === 3 && minutes < 3 * 60)) {
-    text = "🚨 Königreich-Kampf ist im Gange, Schild prüfen und aktivieren oder erneuern!";
+    text = "🚨 Königreich-Kampf ist im Gange 🚨\n Schild prüfen und aktivieren oder erneuern!";
   }
 
   if (text) {
