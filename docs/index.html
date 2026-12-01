@@ -122,9 +122,9 @@
   </div>
 
   <div class="tabs">
-    <button class="tab active" data-tab="prev">Kutscher-Vorschau</button>
-    <button class="tab" data-tab="cand">Statistik</button>
-    <button class="tab" data-tab="chart">Diagramm</button>
+    <button class="tab tab1 active" data-tab="prev">Kutscher-Vorschau</button>
+    <button class="tab tab1" data-tab="cand">Statistik</button>
+    <button class="tab tab1" data-tab="chart">Diagramm</button>
   </div>
 
   <div class="card" id="prev">
@@ -176,9 +176,19 @@
   <div class="eyebrow">Tipps & Tricks</div>
   <h1>Hier könnte Ihre Werbung stehen :) - ToDo</h1>
   <div class="tabs">
-    <button class="tab" data-tab="">Helden</button>
-    <button class="tab" data-tab="">Allianz-Duell</button>
-    <button class="tab" data-tab="">Diamanten</button>
+    <button class="tab tab2 active" data-tip="helden">Helden</button>
+    <button class="tab tab2" data-tip="allianz">Allianz-Duell</button>
+    <button class="tab tab2" data-tip="diamanten">Diamanten</button>
+  </div>
+
+  <div class="card" id="tip-helden">
+    <p class="hint">Inhalt für Helden folgt.</p>
+  </div>
+  <div class="card hidden" id="tip-allianz">
+    <p class="hint">Inhalt für Allianz-Duell folgt.</p>
+  </div>
+  <div class="card hidden" id="tip-diamanten">
+    <p class="hint">Inhalt für Diamanten folgt.</p>
   </div>
 
   <footer id="updated"></footer>
@@ -217,11 +227,11 @@ function updateEventBanner() {
   let text = null;
 
   // Freitag 18:00 bis Samstag 03:00
-  if ((day === 2 && minutes >= 18 * 60) || (day === 6 && minutes < 3 * 60)) {
-    text = "⚠️ Schild aktivieren";
+  if ((day === 5 && minutes >= 18 * 60) || (day === 6 && minutes < 3 * 60)) {
+    text = "⚠️ Königreich-Kampf beginnt morgen, Schild aktivieren!";
   // Samstag 03:00 bis Sonntag 03:00
-  } else if ((day === 6 && minutes >= 3 * 60) || (day === 0 && minutes < 3 * 60)) {
-    text = "🚨 Schild aktivieren oder erneuern";
+  } else if ((day === 2 && minutes >= 3 * 60) || (day === 3 && minutes < 3 * 60)) {
+    text = "🚨 Königreich-Kampf ist im Gange, Schild prüfen und aktivieren oder erneuern!";
   }
 
   if (text) {
@@ -286,10 +296,18 @@ fetch("data.json?_=" + Date.now())
     document.getElementById("date").textContent = "Fehler: " + err.message;
   });
 
-document.querySelectorAll(".tab").forEach(btn => btn.addEventListener("click", () => {
-  document.querySelectorAll(".tab").forEach(b => b.classList.toggle("active", b === btn));
+// Haupt-Tabs (tab1): steuern nur prev / cand / chart
+document.querySelectorAll(".tab1").forEach(btn => btn.addEventListener("click", () => {
+  document.querySelectorAll(".tab1").forEach(b => b.classList.toggle("active", b === btn));
   ["prev", "cand", "chart"].forEach(id =>
     document.getElementById(id).classList.toggle("hidden", btn.dataset.tab !== id));
+}));
+
+// Platzhalter-Tabs (tab2): steuern nur ihre eigenen Panels
+document.querySelectorAll(".tab2").forEach(btn => btn.addEventListener("click", () => {
+  document.querySelectorAll(".tab2").forEach(b => b.classList.toggle("active", b === btn));
+  ["helden", "allianz", "diamanten"].forEach(key =>
+    document.getElementById("tip-" + key).classList.toggle("hidden", btn.dataset.tip !== key));
 }));
 </script>
 </body>
