@@ -4,7 +4,7 @@
     "nick_name": "Alatar",
     "rank": 4,
     "rank_label": "R4 · Overseer",
-    "power": 52761465,
+    "power": 52491239,
     "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_275013198096_1795639625931.jpg",
     "counter": 0,
     "last_driven": null
@@ -14,7 +14,7 @@
     "nick_name": "Akamexx",
     "rank": 4,
     "rank_label": "R4",
-    "power": 50972384,
+    "power": 50216749,
     "avatar_url": "/static/avatars/head_90002.png",
     "counter": 2,
     "last_driven": "2026-12-01"
@@ -24,7 +24,7 @@
     "nick_name": "Pestdoctor69",
     "rank": 3,
     "rank_label": "R3",
-    "power": 47488474,
+    "power": 47484569,
     "avatar_url": "/static/avatars/head_90002.png",
     "counter": 1,
     "last_driven": "2026-11-27"
@@ -34,7 +34,7 @@
     "nick_name": "Chriss09385",
     "rank": 3,
     "rank_label": "R3",
-    "power": 40180191,
+    "power": 40176286,
     "avatar_url": "/static/avatars/head_90001.png",
     "counter": 0,
     "last_driven": null
@@ -54,7 +54,7 @@
     "nick_name": "LordHelmchen2",
     "rank": 3,
     "rank_label": "R3",
-    "power": 37119847,
+    "power": 37115942,
     "avatar_url": "/static/avatars/head_90001.png",
     "counter": 1,
     "last_driven": "2026-11-23"
@@ -94,7 +94,7 @@
     "nick_name": "JeLo123",
     "rank": 3,
     "rank_label": "R3",
-    "power": 31495849,
+    "power": 31490524,
     "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_274889400592_1795895724340.jpg",
     "counter": 0,
     "last_driven": null
@@ -104,7 +104,7 @@
     "nick_name": "Claudine006",
     "rank": 4,
     "rank_label": "R4 · Diplomat",
-    "power": 30746423,
+    "power": 30742518,
     "avatar_url": "/static/avatars/head_90002.png",
     "counter": 1,
     "last_driven": "2026-11-18"
@@ -150,6 +150,16 @@
     "last_driven": "2026-11-21"
   },
   {
+    "uid": "272920011024",
+    "nick_name": "BilboBaggins79",
+    "rank": 3,
+    "rank_label": "R3",
+    "power": 22521819,
+    "avatar_url": "/static/avatars/head_90001.png",
+    "counter": 1,
+    "last_driven": "2026-12-02"
+  },
+  {
     "uid": "272878747920",
     "nick_name": "DoktorLocke",
     "rank": 3,
@@ -158,16 +168,6 @@
     "avatar_url": "/static/avatars/head_90001.png",
     "counter": 1,
     "last_driven": "2026-11-19"
-  },
-  {
-    "uid": "272920011024",
-    "nick_name": "BilboBaggins79",
-    "rank": 3,
-    "rank_label": "R3",
-    "power": 21770447,
-    "avatar_url": "/static/avatars/head_90001.png",
-    "counter": 0,
-    "last_driven": null
   },
   {
     "uid": "272790552848",
