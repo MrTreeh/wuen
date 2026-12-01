@@ -6,19 +6,19 @@
     3
   ],
   "driver": {
-    "uid": "376428044560",
-    "nick_name": "DoctorLarsNacht",
-    "rank_label": "R3",
+    "uid": "274966495504",
+    "nick_name": "Akamexx",
+    "rank_label": "R4",
     "power": 16411547,
-    "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png"
+    "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90002.png"
   },
   "candidates": [
     {
       "uid": "274966495504",
       "nick_name": "Akamexx",
       "rank_label": "R4",
-      "counter": 0,
-      "last_driven": null,
+      "counter": 2,
+      "last_driven": "2026-12-01",
       "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90002.png",
       "eligible_today": false
     },
@@ -35,8 +35,8 @@
       "uid": "272620060944",
       "nick_name": "Claudine006",
       "rank_label": "R4 · Diplomat",
-      "counter": 0,
-      "last_driven": null,
+      "counter": 1,
+      "last_driven": "2026-11-18",
       "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90002.png",
       "eligible_today": false
     },
@@ -44,8 +44,8 @@
       "uid": "272878747920",
       "nick_name": "DoktorLocke",
       "rank_label": "R3",
-      "counter": 0,
-      "last_driven": null,
+      "counter": 1,
+      "last_driven": "2026-11-19",
       "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png",
       "eligible_today": true
     },
@@ -53,8 +53,8 @@
       "uid": "272856547600",
       "nick_name": "DrVanHelsing7856",
       "rank_label": "R3",
-      "counter": 0,
-      "last_driven": null,
+      "counter": 1,
+      "last_driven": "2026-11-20",
       "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90002.png",
       "eligible_today": true
     },
@@ -80,8 +80,8 @@
       "uid": "274880651536",
       "nick_name": "KaffeeLatte",
       "rank_label": "R3",
-      "counter": 0,
-      "last_driven": null,
+      "counter": 1,
+      "last_driven": "2026-11-21",
       "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png",
       "eligible_today": true
     },
@@ -89,8 +89,8 @@
       "uid": "273327210768",
       "nick_name": "LordHelmchen2",
       "rank_label": "R3",
-      "counter": 0,
-      "last_driven": null,
+      "counter": 1,
+      "last_driven": "2026-11-23",
       "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png",
       "eligible_today": true
     },
@@ -98,8 +98,8 @@
       "uid": "272952475920",
       "nick_name": "LunnaD",
       "rank_label": "R4",
-      "counter": 0,
-      "last_driven": null,
+      "counter": 1,
+      "last_driven": "2026-11-22",
       "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_272952475920_1795545672003.jpg",
       "eligible_today": false
     },
@@ -107,8 +107,8 @@
       "uid": "273814380816",
       "nick_name": "MasteryLuke",
       "rank_label": "R3",
-      "counter": 0,
-      "last_driven": null,
+      "counter": 1,
+      "last_driven": "2026-11-24",
       "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png",
       "eligible_today": true
     },
@@ -134,8 +134,8 @@
       "uid": "274988687632",
       "nick_name": "Pestdoctor69",
       "rank_label": "R3",
-      "counter": 0,
-      "last_driven": null,
+      "counter": 1,
+      "last_driven": "2026-11-27",
       "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90002.png",
       "eligible_today": true
     },
@@ -143,8 +143,8 @@
       "uid": "272784654608",
       "nick_name": "Raubmöwe",
       "rank_label": "R5",
-      "counter": 0,
-      "last_driven": null,
+      "counter": 1,
+      "last_driven": "2026-11-25",
       "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png",
       "eligible_today": false
     },
@@ -152,8 +152,8 @@
       "uid": "274845925648",
       "nick_name": "SkyLightPlayer",
       "rank_label": "R3",
-      "counter": 0,
-      "last_driven": null,
+      "counter": 1,
+      "last_driven": "2026-11-28",
       "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png",
       "eligible_today": true
     },
@@ -161,8 +161,8 @@
       "uid": "272920011024",
       "nick_name": "BilboBaggins79",
       "rank_label": "R3",
-      "counter": 1,
-      "last_driven": "2026-11-25",
+      "counter": 0,
+      "last_driven": null,
       "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png",
       "eligible_today": true
     },
@@ -170,8 +170,8 @@
       "uid": "274708046096",
       "nick_name": "Chriss09385",
       "rank_label": "R3",
-      "counter": 1,
-      "last_driven": "2026-11-25",
+      "counter": 0,
+      "last_driven": null,
       "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png",
       "eligible_today": true
     },
@@ -180,7 +180,7 @@
       "nick_name": "Doctor4NLjmiAH",
       "rank_label": "R3",
       "counter": 1,
-      "last_driven": "2026-11-26",
+      "last_driven": "2026-11-14",
       "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png",
       "eligible_today": true
     },
@@ -189,7 +189,7 @@
       "nick_name": "Doctor4PB4jsIl",
       "rank_label": "R3",
       "counter": 1,
-      "last_driven": "2026-11-26",
+      "last_driven": "2026-11-16",
       "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png",
       "eligible_today": true
     },
@@ -198,7 +198,7 @@
       "nick_name": "Doctor4Q8PePmv",
       "rank_label": "R3",
       "counter": 1,
-      "last_driven": "2026-11-26",
+      "last_driven": "2026-11-17",
       "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90002.png",
       "eligible_today": true
     },
@@ -207,7 +207,7 @@
       "nick_name": "AinsleyCain",
       "rank_label": "R4",
       "counter": 1,
-      "last_driven": "2026-11-28",
+      "last_driven": "2026-11-29",
       "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_272938926352_1793485228782.jpg",
       "eligible_today": false
     },
@@ -224,8 +224,8 @@
       "uid": "376428044560",
       "nick_name": "DoctorLarsNacht",
       "rank_label": "R3",
-      "counter": 1,
-      "last_driven": "2026-11-30",
+      "counter": 0,
+      "last_driven": null,
       "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png",
       "eligible_today": true
     }
