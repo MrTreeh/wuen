@@ -92,6 +92,7 @@
     background: linear-gradient(90deg, #f72585, #ff424d, #f72585);
     background-size: 200% 100%;
     animation: banner-glow 1.5s ease-in-out infinite, banner-shift 3s linear infinite;
+    white-space: pre-line;
   }
   @keyframes banner-glow {
     0%, 100% { box-shadow: 0 0 15px #f72585, 0 0 30px rgba(247, 37, 133, .5); }
@@ -228,10 +229,10 @@ function updateEventBanner() {
 
   // Freitag 18:00 bis Samstag 03:00
   if ((day === 5 && minutes >= 18 * 60) || (day === 6 && minutes < 3 * 60)) {
-    text = "⚠️ Königreich-Kampf beginnt morgen ⚠️\n Schild aktivieren!";
+    text = "⚠️ Königreich-Kampf beginnt morgen ⚠️\nSchild aktivieren!";
   // Samstag 03:00 bis Sonntag 03:00
   } else if ((day === 2 && minutes >= 3 * 60) || (day === 3 && minutes < 3 * 60)) {
-    text = "🚨 Königreich-Kampf ist im Gange 🚨\n Schild prüfen und aktivieren oder erneuern!";
+    text = "🚨 Königreich-Kampf ist im Gange 🚨\nSchild prüfen und aktivieren oder erneuern!";
   }
 
   if (text) {
