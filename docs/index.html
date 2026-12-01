@@ -60,6 +60,9 @@
   table { width: 100%; border-collapse: collapse; }
   th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); }
   th { color: var(--muted); font-weight: 500; font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; }
+  th.sortable { cursor: pointer; user-select: none; }
+  th.sortable:hover { color: var(--text); }
+  th.sortable .arrow { color: var(--accent); margin-left: 4px; }
   td.num { text-align: right; font-variant-numeric: tabular-nums; }
   tr.first td { color: var(--accent); font-weight: 600; }
   footer { color: var(--muted); font-size: .85rem; text-align: center; margin-top: 24px; }
@@ -137,7 +140,12 @@
 
   <div class="card hidden" id="cand">
     <table>
-      <thead><tr><th>#</th><th>Name</th><th>Rang</th><th class="num">Counter</th><th>Zuletzt gefahren</th></tr></thead>
+      <thead><tr>
+        <th class="sortable" data-sort="name">Name<span class="arrow"></span></th>
+        <th class="sortable" data-sort="rank">Rang<span class="arrow"></span></th>
+        <th class="sortable num" data-sort="counter">Counter<span class="arrow"></span></th>
+        <th class="sortable" data-sort="last">Zuletzt gefahren<span class="arrow"></span></th>
+      </tr></thead>
       <tbody id="cand-body"></tbody>
     </table>
   </div>
@@ -245,6 +253,60 @@ function updateEventBanner() {
 updateEventBanner();
 setInterval(updateEventBanner, 30 * 1000);
 
+// ---- Statistik-Sortierung ----
+const sortState = { key: "name", dir: 1 };
+let candidates = [];
+
+const rankNum = m => parseInt(String(m.rank_label ?? "").replace(/\D/g, ""), 10) || 0;
+
+const sortValue = (m, key) => {
+  switch (key) {
+    case "name":    return String(m.nick_name ?? "").toLowerCase();
+    case "rank":    return rankNum(m);
+    case "counter": return Number(m.counter) || 0;
+    case "last":    return String(m.last_driven ?? "");
+  }
+  return "";
+};
+
+function renderCandidates() {
+  const sorted = [...candidates].sort((a, b) => {
+    const va = sortValue(a, sortState.key);
+    const vb = sortValue(b, sortState.key);
+    if (va < vb) return -1 * sortState.dir;
+    if (va > vb) return  1 * sortState.dir;
+    return String(a.nick_name).localeCompare(String(b.nick_name), "de");
+  });
+
+  document.getElementById("cand-body").innerHTML = sorted.map((m, i) =>
+    `<tr class="${i === 0 && sortState.key === "counter" && sortState.dir === 1 ? "first" : ""}">
+       <td><div class="namecell">${avatar(m.avatar_url, "small")}${esc(m.nick_name)}</div></td>
+       <td>${esc(m.rank_label)}</td>
+       <td class="num">${m.counter}</td>
+       <td>${fmtDate(m.last_driven)}</td>
+     </tr>`).join("");
+
+  document.querySelectorAll("th.sortable").forEach(th => {
+    const arrow = th.querySelector(".arrow");
+    if (th.dataset.sort === sortState.key) {
+      arrow.textContent = sortState.dir === 1 ? "▲" : "▼";
+    } else {
+      arrow.textContent = "";
+    }
+  });
+}
+
+document.querySelectorAll("th.sortable").forEach(th => th.addEventListener("click", () => {
+  const key = th.dataset.sort;
+  if (sortState.key === key) {
+    sortState.dir = -sortState.dir;
+  } else {
+    sortState.key = key;
+    sortState.dir = 1;
+  }
+  renderCandidates();
+}));
+
 // ---- Kutscher-Daten ----
 fetch("data.json?_=" + Date.now())
   .then(r => {
@@ -272,16 +334,14 @@ fetch("data.json?_=" + Date.now())
        <td>R${p.allowed_ranks.join(", R")}</td>
        <td>${p.driver ? `<div class="namecell">${avatar(p.driver.avatar_url, "small")}${esc(p.driver.nick_name)}</div>` : "–"}</td></tr>`).join("");
 
-    // Statistik-Tabelle
-    document.getElementById("cand-body").innerHTML = d.candidates.map((m, i) =>
-      `<tr class="${i === 0 ? "first" : ""}">
-         <td>${i + 1}</td><td><div class="namecell">${avatar(m.avatar_url, "small")}${esc(m.nick_name)}</div></td><td>${esc(m.rank_label)}</td>
-         <td class="num">${m.counter}</td><td>${fmtDate(m.last_driven)}</td>
-       </tr>`).join("");
+    // Statistik-Tabelle (sortierbar)
+    candidates = d.candidates;
+    renderCandidates();
 
-    // Diagramm
+    // Diagramm (immer nach Counter absteigend)
+    const byCounter = [...d.candidates].sort((a, b) => (b.counter - a.counter));
     const maxCounter = Math.max(1, ...d.candidates.map(m => m.counter));
-    document.getElementById("cand-chart").innerHTML = d.candidates.map((m, i) => {
+    document.getElementById("cand-chart").innerHTML = byCounter.map((m, i) => {
       const pct = (m.counter / maxCounter) * 100;
       return `<div class="bar-row ${i === 0 ? "first" : ""}">
         <div class="bar-label">${avatar(m.avatar_url, "small")}${esc(m.nick_name)}</div>
