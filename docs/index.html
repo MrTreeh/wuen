@@ -80,10 +80,33 @@
   .bar { height: 100%; background: var(--line); border-radius: 6px; transition: width .4s ease; }
   .bar-row.first .bar { background: var(--accent); }
   .bar-value { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+
+  /* Event-Banner */
+  #event-banner {
+    display: none;
+    position: sticky; top: 0; z-index: 9999;
+    margin: -32px -16px 24px;
+    padding: 14px 20px;
+    text-align: center; font-weight: 800; font-size: 1.1rem; letter-spacing: .5px;
+    color: #fff;
+    background: linear-gradient(90deg, #f72585, #ff424d, #f72585);
+    background-size: 200% 100%;
+    animation: banner-glow 1.5s ease-in-out infinite, banner-shift 3s linear infinite;
+  }
+  @keyframes banner-glow {
+    0%, 100% { box-shadow: 0 0 15px #f72585, 0 0 30px rgba(247, 37, 133, .5); }
+    50%      { box-shadow: 0 0 35px #f72585, 0 0 70px rgba(247, 37, 133, .9); }
+  }
+  @keyframes banner-shift {
+    0%   { background-position: 0% 50%; }
+    100% { background-position: 200% 50%; }
+  }
 </style>
 </head>
 <body>
 <div class="wrap">
+  <div id="event-banner"></div>
+
   <div class="eyebrow">Kutscher-Board</div>
   <h1>Heutiger Kutscher</h1>
 
@@ -118,12 +141,12 @@
     </table>
   </div>
 
-    <div class="card hidden" id="chart">
+  <div class="card hidden" id="chart">
     <div class="chart" id="cand-chart"></div>
   </div>
 
   <hr style="max-width: 800px; margin: 24px auto; border: none; border-top: 1px solid #2a2f3a;">
-  
+
   <div class="eyebrow">Codes</div>
   <h1>Geschenk-Codes finden und einlösen</h1>
   <a href="https://lastasylum.gg/en/codes" target="_blank" rel="noopener" style="color: #a78bfa;">Übersicht über aktuell gültige Codes</a>
@@ -147,9 +170,9 @@
     <li>Geschenk-Code einfügen und bestätigen.</li>
     <li>Die Geschenke müssen unter Nachrichten -> System abgeholt werden.</li>
   </ol>
-  
+
   <hr style="max-width: 800px; margin: 24px auto; border: none; border-top: 1px solid #2a2f3a;">
-  
+
   <div class="eyebrow">Tipps & Tricks</div>
   <h1>Hier könnte Ihre Werbung stehen :) - ToDo</h1>
   <div class="tabs">
@@ -157,7 +180,7 @@
     <button class="tab" data-tab="">Allianz-Duell</button>
     <button class="tab" data-tab="">Diamanten</button>
   </div>
-  
+
   <footer id="updated"></footer>
 </div>
 <script>
@@ -174,6 +197,44 @@ const avatar = (url, cls) =>
   url ? `<img class="avatar ${cls}" src="${esc(url)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">`
       : `<span class="avatar ${cls}"></span>`;
 
+// ---- Event-Banner (Deutsche Zeit, unabhaengig vom Geraet) ----
+function berlinNow() {
+  const parts = new Intl.DateTimeFormat("en-US", {
+    timeZone: "Europe/Berlin",
+    weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false,
+  }).formatToParts(new Date());
+  const get = t => parts.find(p => p.type === t).value;
+  const dayMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+  return {
+    day: dayMap[get("weekday")],
+    minutes: (parseInt(get("hour"), 10) % 24) * 60 + parseInt(get("minute"), 10),
+  };
+}
+
+function updateEventBanner() {
+  const banner = document.getElementById("event-banner");
+  const { day, minutes } = berlinNow();
+  let text = null;
+
+  // Freitag 18:00 bis Samstag 03:00
+  if ((day === 2 && minutes >= 18 * 60) || (day === 6 && minutes < 3 * 60)) {
+    text = "⚠️ Schild aktivieren";
+  // Samstag 03:00 bis Sonntag 03:00
+  } else if ((day === 6 && minutes >= 3 * 60) || (day === 0 && minutes < 3 * 60)) {
+    text = "🚨 Schild aktivieren oder erneuern";
+  }
+
+  if (text) {
+    banner.textContent = text;
+    banner.style.display = "block";
+  } else {
+    banner.style.display = "none";
+  }
+}
+updateEventBanner();
+setInterval(updateEventBanner, 30 * 1000);
+
+// ---- Kutscher-Daten ----
 fetch("data.json?_=" + Date.now())
   .then(r => {
     if (!r.ok) throw new Error("data.json: HTTP " + r.status);
