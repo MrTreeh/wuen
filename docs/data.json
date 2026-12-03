@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-03",
-  "weekday": "Donnerstag",
-  "updated_at": "2026-12-03T00:30:46+01:00",
+  "date": "2026-12-04",
+  "weekday": "Freitag",
+  "updated_at": "2026-12-04T00:30:49+01:00",
   "allowed_ranks": [
     3
   ],
   "driver": {
-    "uid": "274708046096",
-    "nick_name": "Chriss09385",
+    "uid": "274899763472",
+    "nick_name": "ElPatron220",
     "rank_label": "R3",
-    "power": 42414320,
+    "power": 39575994,
     "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png"
   },
   "candidates": [
@@ -21,15 +21,6 @@
       "last_driven": null,
       "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_275013198096_1795639625931.jpg",
       "eligible_today": false
-    },
-    {
-      "uid": "274899763472",
-      "nick_name": "ElPatron220",
-      "rank_label": "R3",
-      "counter": 0,
-      "last_driven": null,
-      "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png",
-      "eligible_today": true
     },
     {
       "uid": "274889400592",
@@ -47,6 +38,15 @@
       "counter": 0,
       "last_driven": null,
       "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png",
+      "eligible_today": true
+    },
+    {
+      "uid": "274802835728",
+      "nick_name": "mostlyharmless",
+      "rank_label": "R3",
+      "counter": 0,
+      "last_driven": null,
+      "avatar_url": "https://phs-image.globallap.com/ASTC6_274802835728_1786308754351.jpg",
       "eligible_today": true
     },
     {
@@ -221,6 +221,15 @@
       "eligible_today": true
     },
     {
+      "uid": "274899763472",
+      "nick_name": "ElPatron220",
+      "rank_label": "R3",
+      "counter": 1,
+      "last_driven": "2026-12-04",
+      "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png",
+      "eligible_today": true
+    },
+    {
       "uid": "274966495504",
       "nick_name": "Akamexx",
       "rank_label": "R4",
@@ -232,20 +241,6 @@
   ],
   "preview": [
     {
-      "date": "2026-12-04",
-      "weekday": "Freitag",
-      "allowed_ranks": [
-        3
-      ],
-      "driver": {
-        "uid": "274899763472",
-        "nick_name": "ElPatron220",
-        "rank_label": "R3",
-        "power": 37658897,
-        "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png"
-      }
-    },
-    {
       "date": "2026-12-05",
       "weekday": "Samstag",
       "allowed_ranks": [
@@ -256,7 +251,7 @@
         "uid": "275013198096",
         "nick_name": "Alatar",
         "rank_label": "R4 · Overseer",
-        "power": 53646198,
+        "power": 50707986,
         "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_275013198096_1795639625931.jpg"
       }
     },
@@ -270,7 +265,7 @@
         "uid": "274889400592",
         "nick_name": "JeLo123",
         "rank_label": "R3",
-        "power": 31495868,
+        "power": 31736617,
         "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_274889400592_1795895724340.jpg"
       }
     },
@@ -284,7 +279,7 @@
         "uid": "481438204176",
         "nick_name": "Mikiriki",
         "rank_label": "R3",
-        "power": 6709348,
+        "power": 7144627,
         "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png"
       }
     },
@@ -299,7 +294,7 @@
         "uid": "273274650896",
         "nick_name": "MrsLin266",
         "rank_label": "R4 · Militarist",
-        "power": 31594733,
+        "power": 28978606,
         "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_273274650896_1795556717591.jpg"
       }
     },
@@ -310,10 +305,24 @@
         3
       ],
       "driver": {
+        "uid": "274802835728",
+        "nick_name": "mostlyharmless",
+        "rank_label": "R3",
+        "power": 18817083,
+        "avatar_url": "https://phs-image.globallap.com/ASTC6_274802835728_1786308754351.jpg"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": "Donnerstag",
+      "allowed_ranks": [
+        3
+      ],
+      "driver": {
         "uid": "272790552848",
         "nick_name": "Doctor4NLjmiAH",
         "rank_label": "R3",
-        "power": 21157652,
+        "power": 21023788,
         "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png"
       }
     }
