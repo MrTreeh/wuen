@@ -193,7 +193,8 @@
   <div class="card" id="tip-regeln">
     <h1>Regeln des Servers 272</h1>
     <p><b>Website des Servers</b></p>
-      <p>Hier Klicken um die <a href="https://last-asylum-272-compass.lovable.app" target="_blank" rel="noopener" style="color: #a78bfa;">Website des Servers</a> zu besuchen.<p>
+      <p>Hier klicken um die <a href="https://last-asylum-272-compass.lovable.app" target="_blank" rel="noopener" style="color: #a78bfa;">Website des Servers</a> zu besuchen.</p>
+      <p>Die Website erfordert eine Anmeldung und die Verifikation durch einen Screenshot des eigenen Accounts.</p>
     <p><b>NAP-Regeln</b></p>
     <ol>
       <li>Kein Angriff auf NAP-Mitglieder</li>
@@ -395,7 +396,7 @@ document.querySelectorAll(".tab1").forEach(btn => btn.addEventListener("click", 
 // Platzhalter-Tabs (tab2): steuern nur ihre eigenen Panels
 document.querySelectorAll(".tab2").forEach(btn => btn.addEventListener("click", () => {
   document.querySelectorAll(".tab2").forEach(b => b.classList.toggle("active", b === btn));
-  ["helden", "allianz", "diamanten"].forEach(key =>
+  ["regeln", "helden", "allianz", "diamanten"].forEach(key =>
     document.getElementById("tip-" + key).classList.toggle("hidden", btn.dataset.tip !== key));
 }));
 </script>
