@@ -191,6 +191,7 @@
   <h1>Kleine Infos und Guides zum Spiel</h1>
   <div class="tabs">
     <button class="tab tab2 active" data-tip="regeln">Server-Regeln</button>
+    <button class="tab tab2" data-tip="staerkerwerden">Stärker werden</button>
     <button class="tab tab2" data-tip="helden">Helden</button>
     <button class="tab tab2" data-tip="allianz">Allianz-Duell</button>
     <button class="tab tab2" data-tip="diamanten">Diamanten</button>
@@ -227,6 +228,9 @@
   </div>
   <div class="card hidden" id="tip-helden">
     <p class="hint">Inhalt für Helden folgt.</p>
+  </div>
+  <div class="card hidden" id="tip-staerkerwerden">
+    <p class="hint">Inhalt für Stärker werden folgt.</p>
   </div>
   <div class="card hidden" id="tip-allianz">
 
@@ -727,7 +731,7 @@ document.querySelectorAll(".tab1").forEach(btn => btn.addEventListener("click", 
 // Platzhalter-Tabs (tab2): steuern nur ihre eigenen Panels
 document.querySelectorAll(".tab2").forEach(btn => btn.addEventListener("click", () => {
   document.querySelectorAll(".tab2").forEach(b => b.classList.toggle("active", b === btn));
-  ["regeln", "helden", "allianz", "diamanten"].forEach(key =>
+  ["regeln", "staerkerwerden", "helden", "allianz", "diamanten"].forEach(key =>
     document.getElementById("tip-" + key).classList.toggle("hidden", btn.dataset.tip !== key));
 }));
 </script>
