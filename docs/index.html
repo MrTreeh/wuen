@@ -59,6 +59,8 @@
   .hidden { display: none; }
   table { width: 100%; border-collapse: collapse; }
   th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  td.right, th.right { text-align: right; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  td.center, th.center { text-align: center; padding: 10px 12px; border-bottom: 1px solid var(--line); }
   th { color: var(--muted); font-weight: 500; font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; }
   th.sortable { cursor: pointer; user-select: none; }
   th.sortable:hover { color: var(--text); }
@@ -241,46 +243,46 @@
   <table>
     <thead>
       <tr>
-        <th style="width: 40%;">Aktion</th>
-        <th style="width: 15%;" class="num">Punkte</th>
+        <th style="width: 30%;">Aktion</th>
+        <th style="width: 15%;" class="right">Punkte</th>
         <th style="width: 15%;">Priorität</th>
-        <th style="width: 30%;">Tipps</th>
+        <th style="width: 40%;">Tipps</th>
       </tr>
     </thead>
     <tbody>
       <tr>
         <td>Rabenessenz verbrauchen</td>
-        <td class="num">5.125</td>
-        <td>🔴</td>
+        <td class="right">5.125</td>
+        <td class="center">🔴</td>
         <td>Sparen und heute verbrauchen!</td>
       </tr>
       <tr>
         <td>Falken-Quest abschließen</td>
-        <td class="num">25.500</td>
+        <td class="right">25.500</td>
         <td>🔴</td>
         <td>Geschenkte Punkte</td>
       </tr>
       <tr>
         <td>Ausdauer verbrauchen</td>
-        <td class="num">307,5</td>
+        <td class="right">307,5</td>
         <td>🔴</td>
         <td></td>
       </tr>
       <tr>
         <td>Rabenfrucht verbrauchen</td>
-        <td class="num">6,15</td>
+        <td class="right">6,15</td>
         <td>🟡</td>
         <td>Sparen und heute verbrauchen!</td>
       </tr>
       <tr>
         <td>100 Getreide/Holz/Kräuter verbrauchen</td>
-        <td class="num">10,25</td>
+        <td class="right">10,25</td>
         <td>🟡</td>
         <td>Truppen zum Sammeln schicken, wenn nichts zu tun ist!</td>
       </tr>
       <tr>
         <td>660 Gegengift verbrauchen</td>
-        <td class="num">2,05</td>
+        <td class="right">2,05</td>
         <td>🟢</td>
         <td>Lieber für Phase 4 sparen!</td>
       </tr>
@@ -292,7 +294,7 @@
     <thead>
       <tr>
         <th>Aktion</th>
-        <th class="num">Punkte</th>
+        <th class="right">Punkte</th>
         <th>Priorität</th>
         <th>Tipps</th>
       </tr>
@@ -300,31 +302,31 @@
     <tbody>
       <tr>
         <td>Karawane entsenden (nur UR)</td>
-        <td class="num">210.000</td>
+        <td class="right">210.000</td>
         <td>🔴</td>
         <td>5x Handelspakt verwenden garantiert eine UR-Karawane!</td>
       </tr>
       <tr>
         <td>Versteckte Operation ausführen (nur UR)</td>
-        <td class="num">157.500</td>
+        <td class="right">157.500</td>
         <td>🔴</td>
         <td>Verdeckte Aufträge verwenden, keine Grantie für UR-Operationen!</td>
       </tr>
       <tr>
         <td>1-Min Bau-Beschleunigung verwenden</td>
-        <td class="num">127,5</td>
+        <td class="right">127,5</td>
         <td>🔴</td>
         <td>Bau beschleunigen, so lange es Sinn macht!</td>
       </tr>
       <tr>
         <td>Gebäude-Macht erhöhen</td>
-        <td class="num">22,5</td>
+        <td class="right">22,5</td>
         <td>🟡</td>
         <td>Hammer-Icon nach erfolgreichem Bau muss geklickt werden!</td>
       </tr>
       <tr>
         <td>Überlebende rekrutieren</td>
-        <td class="num">3.075</td>
+        <td class="right">3.075</td>
         <td>🟡</td>
         <td>Alle Überlebenden-Rekrutierungs-Tickets verwenden!</td>
       </tr>
@@ -336,7 +338,7 @@
     <thead>
       <tr>
         <th>Aktion</th>
-        <th class="num">Punkte</th>
+        <th class="right">Punkte</th>
         <th>Priorität</th>
         <th>Tipps</th>
       </tr>
@@ -344,55 +346,55 @@
     <tbody>
       <tr>
         <td>Lv.3 Raben-Ausrüstungstruhe öffnen</td>
-        <td class="num">20.500</td>
+        <td class="right">20.500</td>
         <td>🔴/td>
         <td>Sparen und heute verbrauchen! Bringt realistisch die meisten Punkte.</td>
       </tr>
       <tr>
         <td>Lv.2 Raben-Ausrüstungstruhe öffnen</td>
-        <td class="num">6.765</td>
+        <td class="right">6.765</td>
         <td>🔴</td>
         <td>Sparen und heute verbrauchen! Sehr gute Punkte-Quelle.</td>
       </tr>
       <tr>
         <td>Lv.1 Raben-Ausrüstungstruhe öffnen</td>
-        <td class="num">2.255</td>
+        <td class="right">2.255</td>
         <td>🔴</td>
         <td>Sparen und heute verbrauchen!</td>
       </tr>
       <tr>
         <td>Falken-Quest abschließen</td>
-        <td class="num">25.500</td>
+        <td class="right">25.500</td>
         <td>🔴</td>
         <td>Geschenkte Punkte</td>
       </tr>
       <tr>
         <td>1-Min Forschung-Beschleunigung verwenden</td>
-        <td class="num">127,5</td>
+        <td class="right">127,5</td>
         <td>🔴</td>
         <td>Forschungen beschleunigen, alles verwenden!</td>
       </tr>
       <tr>
         <td>Studien-Schriftrollen verwenden</td>
-        <td class="num">315</td>
+        <td class="right">315</td>
         <td>🟡</td>
         <td>Forschungen starten, alles verwenden!</td>
       </tr>
       <tr>
         <td>Technologiemacht erhöhen</td>
-        <td class="num">22</td>
+        <td class="right">22</td>
         <td>🟡</td>
         <td>Forschung-Icon nach erfolgreicher Forschung muss geklickt werden!</td>
       </tr>
       <tr>
         <td>Lv.4 Raben-Ausrüstungstruhe öffnen</td>
-        <td class="num">61.500</td>
+        <td class="right">61.500</td>
         <td>🟢</td>
         <td>Sparen und heute verbrauchen! Selten.</td>
       </tr>
       <tr>
         <td>Lv.5+ Raben-Ausrüstungstruhe öffnen</td>
-        <td class="num">184.500+</td>
+        <td class="right">184.500+</td>
         <td>🟢</td>
         <td>Sparen und heute verbrauchen! Sehr selten, Lv.6 und Lv.7 praktisch nicht ohne Echtgeld erreichbar.</td>
       </tr>
@@ -404,7 +406,7 @@
     <thead>
       <tr>
         <th>Aktion</th>
-        <th class="num">Punkte</th>
+        <th class="right">Punkte</th>
         <th>Priorität</th>
         <th>Tipps</th>
       </tr>
@@ -412,35 +414,35 @@
     <tbody>
       <tr>
         <td>UR Held-Splitter verwenden</td>
-        <td class="num">20.500</td>
+        <td class="right">20.500</td>
         <td>🔴</td>
         <td>Sparen und heute verbrauchen!</td>
       </tr>
       <tr>
         <td>SSR Held-Splitter verwenden</td>
-        <td class="num">7.175</td>
+        <td class="right">7.175</td>
         <td>🔴</td>
         <td>Sparen und heute verbrauchen!</td>
       </tr>
       <tr>
         <td>SR Held-Splitter verwenden</td>
-        <td class="num">2.050</td>
+        <td class="right">2.050</td>
         <td>🔴</td>
         <td>Sparen und heute verbrauchen!</td>
       </tr>
         <td>660 Gegengift verbrauchen</td>
-        <td class="num">2,05</td>
+        <td class="right">2,05</td>
         <td>🔴</td>
         <td>Sparen und heute verbrauchen! Falls in Phase 1 bereits verwendet, dann heute den Rest verwenden!</td>
       <tr>
         <td>Helden rekrutieren</td>
-        <td class="num">3.825</td>
+        <td class="right">3.825</td>
         <td>🔴</td>
         <td>Sparen und heute verbrauchen!</td>
       </tr>
       <tr>
         <td>Fähigkeitsabzeichen verwenden</td>
-        <td class="num">20,5</td>
+        <td class="right">20,5</td>
         <td>🔴</td>
         <td>Sparen und heute verbrauchen!</td>
       </tr>
@@ -452,7 +454,7 @@
     <thead>
       <tr>
         <th>Aktion</th>
-        <th class="num">Punkte</th>
+        <th class="right">Punkte</th>
         <th>Priorität</th>
         <th>Tipps</th>
       </tr>
@@ -460,13 +462,13 @@
     <tbody>
       <tr>
         <td>Falken-Quest abschließen</td>
-        <td class="num">25.500</td>
+        <td class="right">25.500</td>
         <td>🔴</td>
         <td>Geschenkte Punkte</td>
       </tr>
       <tr>
         <td>1-Min Training-Beschleunigung verwenden</td>
-        <td class="num">127,5</td>
+        <td class="right">127,5</td>
         <td>🔴</td>
         <td>Sparen und heute verbrauchen! Im Zweifel Soldaten loswerden.</td>
       </tr>
@@ -478,19 +480,19 @@
       </tr>
       <tr>
         <td>1-Min Bau-Beschleunigung verwenden</td>
-        <td class="num">127,5</td>
+        <td class="right">127,5</td>
         <td>🔴</td>
         <td>Alles, was übrig ist.</td>
       </tr>
       <tr>
         <td>1-Min Forschung-Beschleunigung verwenden</td>
-        <td class="num">127,5</td>
+        <td class="right">127,5</td>
         <td>🔴</td>
         <td>Alles, was übrig ist.</td>
       </tr>
       <tr>
         <td>Gebäude-/Technologiemacht erhöhen</td>
-        <td class="num"></td>
+        <td class="right"></td>
         <td>🟡</td>
         <td>Hammer-Icon und Forschungs-Icon nach erfolgreichem Bau bzw. erfolgreicher Forschung muss geklickt werden!</td>
       </tr>
@@ -502,7 +504,7 @@
     <thead>
       <tr>
         <th>Aktion</th>
-        <th class="num">Punkte</th>
+        <th class="right">Punkte</th>
         <th>Priorität</th>
         <th>Tipps</th>
       </tr>
@@ -510,13 +512,13 @@
     <tbody>
       <tr>
         <td>Karawane entsenden (nur UR)</td>
-        <td class="num">210.000</td>
+        <td class="right">210.000</td>
         <td>🔴</td>
         <td>5x Handelspakt verwenden garantiert eine UR-Karawane!</td>
       </tr>
       <tr>
         <td>Versteckte Operation ausführen (nur UR)</td>
-        <td class="num">157.500</td>
+        <td class="right">157.500</td>
         <td>🔴</td>
         <td>Verdeckte Aufträge verwenden, keine Grantie für UR-Operationen!</td>
       </tr>
@@ -534,13 +536,13 @@
       </tr>
       <tr>
         <td>1-Min Bau-/Forschung-/Training-Beschleunigung verwenden</td>
-        <td class="num">127,5</td>
+        <td class="right">127,5</td>
         <td>🔴</td>
         <td>Alles, was übrig ist.</td>
       </tr>
       <tr>
         <td>1-Min Heilung-Beschleunigung verwenden</td>
-        <td class="num">127,5</td>
+        <td class="right">127,5</td>
         <td>🟡</td>
         <td>Für die Kämpfe aufheben.</td>
       </tr>
@@ -639,7 +641,7 @@ function renderCandidates() {
     `<tr class="${i === 0 && sortState.key === "counter" && sortState.dir === 1 ? "first" : ""}">
        <td><div class="namecell">${avatar(m.avatar_url, "small")}${esc(m.nick_name)}</div></td>
        <td>${esc(m.rank_label)}</td>
-       <td class="num">${m.counter}</td>
+       <td class="right">${m.counter}</td>
        <td>${fmtDate(m.last_driven)}</td>
      </tr>`).join("");
 
