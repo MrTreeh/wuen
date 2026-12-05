@@ -1,30 +1,30 @@
 [
   {
-    "uid": "275013198096",
-    "nick_name": "Alatar",
-    "rank": 4,
-    "rank_label": "R4 · Overseer",
-    "power": 55060938,
-    "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_275013198096_1795639625931.jpg",
-    "counter": 1,
-    "last_driven": "2026-12-05"
-  },
-  {
     "uid": "274966495504",
     "nick_name": "Akamexx",
     "rank": 4,
     "rank_label": "R4",
-    "power": 53597598,
+    "power": 54787329,
     "avatar_url": "/static/avatars/head_90002.png",
     "counter": 2,
     "last_driven": "2026-12-01"
+  },
+  {
+    "uid": "275013198096",
+    "nick_name": "Alatar",
+    "rank": 4,
+    "rank_label": "R4 · Overseer",
+    "power": 54613887,
+    "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_275013198096_1795639625931.jpg",
+    "counter": 1,
+    "last_driven": "2026-12-05"
   },
   {
     "uid": "274988687632",
     "nick_name": "Pestdoctor69",
     "rank": 3,
     "rank_label": "R3",
-    "power": 47590193,
+    "power": 47781667,
     "avatar_url": "/static/avatars/head_90002.png",
     "counter": 1,
     "last_driven": "2026-11-27"
@@ -34,47 +34,27 @@
     "nick_name": "Chriss09385",
     "rank": 3,
     "rank_label": "R3",
-    "power": 44524182,
+    "power": 44613640,
     "avatar_url": "/static/avatars/head_90001.png",
     "counter": 1,
     "last_driven": "2026-12-03"
-  },
-  {
-    "uid": "274899763472",
-    "nick_name": "ElPatron220",
-    "rank": 3,
-    "rank_label": "R3",
-    "power": 41503994,
-    "avatar_url": "/static/avatars/head_90001.png",
-    "counter": 1,
-    "last_driven": "2026-12-04"
   },
   {
     "uid": "272938926352",
     "nick_name": "AinsleyCain",
     "rank": 4,
     "rank_label": "R4",
-    "power": 40590302,
+    "power": 40604084,
     "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_272938926352_1793485228782.jpg",
     "counter": 1,
     "last_driven": "2026-11-26"
-  },
-  {
-    "uid": "273327210768",
-    "nick_name": "LordHelmchen2",
-    "rank": 3,
-    "rank_label": "R3",
-    "power": 39491692,
-    "avatar_url": "/static/avatars/head_90001.png",
-    "counter": 1,
-    "last_driven": "2026-11-23"
   },
   {
     "uid": "272784654608",
     "nick_name": "Raubmöwe",
     "rank": 5,
     "rank_label": "R5",
-    "power": 37178719,
+    "power": 36605701,
     "avatar_url": "/static/avatars/head_90001.png",
     "counter": 1,
     "last_driven": "2026-11-25"
@@ -84,17 +64,27 @@
     "nick_name": "LunnaD",
     "rank": 4,
     "rank_label": "R4",
-    "power": 34232903,
+    "power": 35725211,
     "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_272952475920_1795545672003.jpg",
     "counter": 1,
     "last_driven": "2026-11-22"
+  },
+  {
+    "uid": "274899763472",
+    "nick_name": "ElPatron220",
+    "rank": 3,
+    "rank_label": "R3",
+    "power": 33728662,
+    "avatar_url": "/static/avatars/head_90001.png",
+    "counter": 1,
+    "last_driven": "2026-12-04"
   },
   {
     "uid": "272620060944",
     "nick_name": "Claudine006",
     "rank": 4,
     "rank_label": "R4 · Diplomat",
-    "power": 33425829,
+    "power": 33723798,
     "avatar_url": "/static/avatars/head_90002.png",
     "counter": 1,
     "last_driven": "2026-11-18"
@@ -104,7 +94,7 @@
     "nick_name": "MrsLin266",
     "rank": 4,
     "rank_label": "R4 · Militarist",
-    "power": 32986120,
+    "power": 29985580,
     "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_273274650896_1795556717591.jpg",
     "counter": 0,
     "last_driven": null
@@ -114,17 +104,17 @@
     "nick_name": "JeLo123",
     "rank": 3,
     "rank_label": "R3",
-    "power": 31785475,
+    "power": 29108156,
     "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_274889400592_1795895724340.jpg",
-    "counter": 0,
-    "last_driven": null
+    "counter": 1,
+    "last_driven": "2026-12-06"
   },
   {
     "uid": "273814380816",
     "nick_name": "MasteryLuke",
     "rank": 3,
     "rank_label": "R3",
-    "power": 29388979,
+    "power": 27496709,
     "avatar_url": "/static/avatars/head_90001.png",
     "counter": 1,
     "last_driven": "2026-11-24"
@@ -134,117 +124,127 @@
     "nick_name": "KaffeeLatte",
     "rank": 3,
     "rank_label": "R3",
-    "power": 25461947,
+    "power": 26918204,
     "avatar_url": "/static/avatars/head_90001.png",
     "counter": 1,
     "last_driven": "2026-11-21"
+  },
+  {
+    "uid": "273327210768",
+    "nick_name": "LordHelmchen2",
+    "rank": 3,
+    "rank_label": "R3",
+    "power": 25219365,
+    "avatar_url": "/static/avatars/head_90001.png",
+    "counter": 1,
+    "last_driven": "2026-11-23"
   },
   {
     "uid": "274428543248",
     "nick_name": "BenKnobi",
     "rank": 3,
     "rank_label": "R3",
-    "power": 24640632,
+    "power": 22311171,
     "avatar_url": "/static/avatars/head_90001.png",
     "counter": 1,
     "last_driven": "2026-11-30"
-  },
-  {
-    "uid": "272878747920",
-    "nick_name": "DoktorLocke",
-    "rank": 3,
-    "rank_label": "R3",
-    "power": 24381657,
-    "avatar_url": "/static/avatars/head_90001.png",
-    "counter": 1,
-    "last_driven": "2026-11-19"
-  },
-  {
-    "uid": "272920011024",
-    "nick_name": "BilboBaggins79",
-    "rank": 3,
-    "rank_label": "R3",
-    "power": 24256561,
-    "avatar_url": "/static/avatars/head_90001.png",
-    "counter": 1,
-    "last_driven": "2026-12-02"
-  },
-  {
-    "uid": "274845925648",
-    "nick_name": "SkyLightPlayer",
-    "rank": 3,
-    "rank_label": "R3",
-    "power": 23270320,
-    "avatar_url": "/static/avatars/head_90001.png",
-    "counter": 1,
-    "last_driven": "2026-11-28"
-  },
-  {
-    "uid": "272790552848",
-    "nick_name": "Doctor4NLjmiAH",
-    "rank": 3,
-    "rank_label": "R3",
-    "power": 21404659,
-    "avatar_url": "/static/avatars/head_90001.png",
-    "counter": 1,
-    "last_driven": "2026-11-14"
   },
   {
     "uid": "272856547600",
     "nick_name": "DrVanHelsing7856",
     "rank": 3,
     "rank_label": "R3",
-    "power": 21127486,
+    "power": 19714448,
     "avatar_url": "/static/avatars/head_90002.png",
     "counter": 1,
     "last_driven": "2026-11-20"
-  },
-  {
-    "uid": "274802835728",
-    "nick_name": "mostlyharmless",
-    "rank": 3,
-    "rank_label": "R3",
-    "power": 18806930,
-    "avatar_url": "https://phs-image.globallap.com/ASTC6_274802835728_1786308754351.jpg",
-    "counter": 0,
-    "last_driven": null
   },
   {
     "uid": "376428044560",
     "nick_name": "DoctorLeashem",
     "rank": 3,
     "rank_label": "R3",
-    "power": 17381305,
+    "power": 17811351,
     "avatar_url": "/static/avatars/head_90002.png",
     "counter": 1,
     "last_driven": "2026-11-29"
   },
   {
-    "uid": "274970272016",
-    "nick_name": "Doctor4Q8PePmv",
+    "uid": "274845925648",
+    "nick_name": "SkyLightPlayer",
     "rank": 3,
     "rank_label": "R3",
-    "power": 16070408,
-    "avatar_url": "/static/avatars/head_90002.png",
+    "power": 15981244,
+    "avatar_url": "/static/avatars/head_90001.png",
     "counter": 1,
-    "last_driven": "2026-11-17"
+    "last_driven": "2026-11-28"
+  },
+  {
+    "uid": "272920011024",
+    "nick_name": "BilboBaggins79",
+    "rank": 3,
+    "rank_label": "R3",
+    "power": 14989685,
+    "avatar_url": "/static/avatars/head_90001.png",
+    "counter": 1,
+    "last_driven": "2026-12-02"
   },
   {
     "uid": "274471469328",
     "nick_name": "Doctor4PB4jsIl",
     "rank": 3,
     "rank_label": "R3",
-    "power": 14433814,
+    "power": 14575808,
     "avatar_url": "/static/avatars/head_90001.png",
     "counter": 1,
     "last_driven": "2026-11-16"
+  },
+  {
+    "uid": "272790552848",
+    "nick_name": "Doctor4NLjmiAH",
+    "rank": 3,
+    "rank_label": "R3",
+    "power": 13938290,
+    "avatar_url": "/static/avatars/head_90001.png",
+    "counter": 1,
+    "last_driven": "2026-11-14"
+  },
+  {
+    "uid": "272878747920",
+    "nick_name": "DoktorLocke",
+    "rank": 3,
+    "rank_label": "R3",
+    "power": 12866411,
+    "avatar_url": "/static/avatars/head_90001.png",
+    "counter": 1,
+    "last_driven": "2026-11-19"
+  },
+  {
+    "uid": "274802835728",
+    "nick_name": "mostlyharmless",
+    "rank": 3,
+    "rank_label": "R3",
+    "power": 11602936,
+    "avatar_url": "https://phs-image.globallap.com/ASTC6_274802835728_1786308754351.jpg",
+    "counter": 0,
+    "last_driven": null
+  },
+  {
+    "uid": "274970272016",
+    "nick_name": "Doctor4Q8PePmv",
+    "rank": 3,
+    "rank_label": "R3",
+    "power": 11174927,
+    "avatar_url": "/static/avatars/head_90002.png",
+    "counter": 1,
+    "last_driven": "2026-11-17"
   },
   {
     "uid": "273325973776",
     "nick_name": "Foffi98",
     "rank": 2,
     "rank_label": "R2",
-    "power": 12115920,
+    "power": 7984384,
     "avatar_url": "/static/avatars/head_90001.png",
     "counter": 0,
     "last_driven": null
@@ -254,7 +254,7 @@
     "nick_name": "Mikiriki",
     "rank": 3,
     "rank_label": "R3",
-    "power": 7773973,
+    "power": 6160522,
     "avatar_url": "/static/avatars/head_90001.png",
     "counter": 0,
     "last_driven": null
@@ -425,6 +425,16 @@
     "rank": 2,
     "rank_label": "R2",
     "power": 431913,
+    "avatar_url": "/static/avatars/head_90001.png",
+    "counter": 0,
+    "last_driven": null
+  },
+  {
+    "uid": "272782942480",
+    "nick_name": "Doctor4NKNquIw",
+    "rank": 1,
+    "rank_label": "R1",
+    "power": 307592,
     "avatar_url": "/static/avatars/head_90001.png",
     "counter": 0,
     "last_driven": null
