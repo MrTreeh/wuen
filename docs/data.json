@@ -1,27 +1,18 @@
 {
-  "date": "2026-12-10",
-  "weekday": "Donnerstag",
-  "updated_at": "2026-12-10T00:30:46+01:00",
+  "date": "2026-12-11",
+  "weekday": "Freitag",
+  "updated_at": "2026-12-11T00:30:57+01:00",
   "allowed_ranks": [
     3
   ],
   "driver": {
-    "uid": "274802835728",
-    "nick_name": "mostlyharmless",
+    "uid": "272790552848",
+    "nick_name": "Doctor4NLjmiAH",
     "rank_label": "R3",
-    "power": 20070789,
-    "avatar_url": "https://phs-image.globallap.com/ASTC6_274802835728_1786308754351.jpg"
+    "power": 22932278,
+    "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png"
   },
   "candidates": [
-    {
-      "uid": "272790552848",
-      "nick_name": "Doctor4NLjmiAH",
-      "rank_label": "R3",
-      "counter": 1,
-      "last_driven": "2026-11-14",
-      "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png",
-      "eligible_today": true
-    },
     {
       "uid": "274471469328",
       "nick_name": "Doctor4PB4jsIl",
@@ -228,23 +219,18 @@
       "last_driven": "2026-12-10",
       "avatar_url": "https://phs-image.globallap.com/ASTC6_274802835728_1786308754351.jpg",
       "eligible_today": true
+    },
+    {
+      "uid": "272790552848",
+      "nick_name": "Doctor4NLjmiAH",
+      "rank_label": "R3",
+      "counter": 2,
+      "last_driven": "2026-12-11",
+      "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png",
+      "eligible_today": true
     }
   ],
   "preview": [
-    {
-      "date": "2026-12-11",
-      "weekday": "Freitag",
-      "allowed_ranks": [
-        3
-      ],
-      "driver": {
-        "uid": "272790552848",
-        "nick_name": "Doctor4NLjmiAH",
-        "rank_label": "R3",
-        "power": 22550243,
-        "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png"
-      }
-    },
     {
       "date": "2026-12-12",
       "weekday": "Samstag",
@@ -256,7 +242,7 @@
         "uid": "272620060944",
         "nick_name": "Claudine006",
         "rank_label": "R4 · Diplomat",
-        "power": 29378358,
+        "power": 31424162,
         "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90002.png"
       }
     },
@@ -270,7 +256,7 @@
         "uid": "274471469328",
         "nick_name": "Doctor4PB4jsIl",
         "rank_label": "R3",
-        "power": 15427361,
+        "power": 15444982,
         "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png"
       }
     },
@@ -284,7 +270,7 @@
         "uid": "274970272016",
         "nick_name": "Doctor4Q8PePmv",
         "rank_label": "R3",
-        "power": 16394844,
+        "power": 17236234,
         "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90002.png"
       }
     },
@@ -299,7 +285,7 @@
         "uid": "272952475920",
         "nick_name": "LunnaD",
         "rank_label": "R4",
-        "power": 33818798,
+        "power": 33452846,
         "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_272952475920_1795545672003.jpg"
       }
     },
@@ -313,8 +299,22 @@
         "uid": "272878747920",
         "nick_name": "DoktorLocke",
         "rank_label": "R3",
-        "power": 22758314,
+        "power": 25018241,
         "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "weekday": "Donnerstag",
+      "allowed_ranks": [
+        3
+      ],
+      "driver": {
+        "uid": "272856547600",
+        "nick_name": "DrVanHelsing7856",
+        "rank_label": "R3",
+        "power": 23481417,
+        "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90002.png"
       }
     }
   ]
