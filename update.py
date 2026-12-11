@@ -109,7 +109,7 @@ def fetch_members():
         params={"fresh": 1},
         headers={
             "Authorization": f"Bearer {API_KEY}",
-            "User-Agent": "Mozilla/5.0 (compatible; KutscherBot/1.0)",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) PowerShell/7",
             "Accept": "application/json",
         },
         timeout=30,
