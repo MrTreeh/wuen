@@ -167,6 +167,7 @@
     <button class="tab tab2" data-tip="helden">Helden</button>
     <button class="tab tab2" data-tip="allianz">Allianz-Duell</button>
     <button class="tab tab2" data-tip="diamanten">Diamanten</button>
+    <button class="tab tab2" data-tip="konto">Konto</button>
   </div>
 
   <div class="card" id="tip-regeln">
@@ -255,6 +256,35 @@
       <li>Server (K272) und eigenen Charakter auswählen.</li>
       <li>Geschenk-Code einfügen und bestätigen.</li>
       <li>Die Geschenke müssen unter Nachrichten -> System abgeholt werden.</li>
+    </ol>
+  </div>
+
+  <div class="card hidden" id="tip-konto">
+    <p><b>Konto binden</b></p>
+    <ol>
+      <li>Im linken oberen Eck auf den eigenen Avatar klicken.</li>
+      <li>Auf Konto klicken.</li>
+      <img src="pics\konto-uebersicht.png" alt="kontouebersicht" style="max-width: 100px; border-radius: 12px;">
+      <li>Auf Benutzerzentrum klicken.</li>
+      <img src="pics\konto-benutzerzentrum.png" alt="kontobenutzerzentrum" style="max-width: 100px; border-radius: 12px;">
+      <li>Auf Konto binden klicken.</li>
+      <img src="pics\benutzerzentrum.png" alt="benutzerzentrum" style="max-width: 100px; border-radius: 12px;">
+      <li>Gewünschte Konto-Art auswählen (z.B. E-Mail-Konto).</li>
+      <img src="pics\konto-binden.png" alt="kontobinden" style="max-width: 100px; border-radius: 12px;">
+      <li>Der entsprechenden Anleitung/Anmeldung folgen.</li>
+    </ol>
+    <p><b>Konto wechseln</b></p>
+    <ol>
+      <li>Im linken oberen Eck auf den eigenen Avatar klicken.</li>
+      <li>Auf Konto klicken.</li>
+      <img src="pics\konto-uebersicht.png" alt="kontouebersicht" style="max-width: 100px; border-radius: 12px;">
+      <li>Auf Benutzerzentrum klicken.</li>
+      <img src="pics\konto-benutzerzentrum.png" alt="kontobenutzerzentrum" style="max-width: 100px; border-radius: 12px;">
+      <li>Auf Konto wechseln klicken.</li>
+      <img src="pics\benutzerzentrum.png" alt="benutzerzentrum" style="max-width: 100px; border-radius: 12px;">
+      <li>Gewünschte Konto-Art auswählen (z.B. E-Mail-Konto).</li>
+      <img src="pics\konto-wechseln.png" alt="kontowechseln" style="max-width: 100px; border-radius: 12px;">
+      <li>Der entsprechenden Anleitung/Anmeldung folgen.</li>
     </ol>
   </div>
 
@@ -802,7 +832,7 @@ document.querySelectorAll(".tab1").forEach(btn => btn.addEventListener("click", 
 // Platzhalter-Tabs (tab2): steuern nur ihre eigenen Panels
 document.querySelectorAll(".tab2").forEach(btn => btn.addEventListener("click", () => {
   document.querySelectorAll(".tab2").forEach(b => b.classList.toggle("active", b === btn));
-  ["regeln", "codes", "staerkerwerden", "helden", "allianz", "diamanten"].forEach(key =>
+  ["regeln", "codes", "konto", "staerkerwerden", "helden", "allianz", "diamanten"].forEach(key =>
     document.getElementById("tip-" + key).classList.toggle("hidden", btn.dataset.tip !== key));
 }));
 </script>
