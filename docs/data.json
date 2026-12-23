@@ -1,27 +1,18 @@
 {
-  "date": "2026-12-23",
-  "weekday": "Mittwoch",
-  "updated_at": "2026-12-23T07:01:47+01:00",
+  "date": "2026-12-24",
+  "weekday": "Donnerstag",
+  "updated_at": "2026-12-24T00:30:52+01:00",
   "allowed_ranks": [
     3
   ],
   "driver": {
-    "uid": "274858336528",
-    "nick_name": "DeSpace",
+    "uid": "274845925648",
+    "nick_name": "SkyLightPlayer",
     "rank_label": "R3",
-    "power": 24404991,
-    "avatar_url": "https://phs-image.globallap.com/ASTC6_274858336528_1788372886517.jpg"
+    "power": 23886922,
+    "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png"
   },
   "candidates": [
-    {
-      "uid": "274845925648",
-      "nick_name": "SkyLightPlayer",
-      "rank_label": "R3",
-      "counter": 1,
-      "last_driven": "2026-11-28",
-      "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png",
-      "eligible_today": true
-    },
     {
       "uid": "376428044560",
       "nick_name": "DoctorLeashem",
@@ -140,15 +131,6 @@
       "eligible_today": true
     },
     {
-      "uid": "274970272016",
-      "nick_name": "Doctor4Q8PePmv",
-      "rank_label": "R3",
-      "counter": 2,
-      "last_driven": "2026-12-14",
-      "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90002.png",
-      "eligible_today": true
-    },
-    {
       "uid": "272952475920",
       "nick_name": "LunnaD",
       "rank_label": "R3",
@@ -219,23 +201,18 @@
       "last_driven": "2026-12-22",
       "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_272938926352_1793485228782.jpg",
       "eligible_today": false
+    },
+    {
+      "uid": "274845925648",
+      "nick_name": "SkyLightPlayer",
+      "rank_label": "R3",
+      "counter": 2,
+      "last_driven": "2026-12-24",
+      "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png",
+      "eligible_today": true
     }
   ],
   "preview": [
-    {
-      "date": "2026-12-24",
-      "weekday": "Donnerstag",
-      "allowed_ranks": [
-        3
-      ],
-      "driver": {
-        "uid": "274845925648",
-        "nick_name": "SkyLightPlayer",
-        "rank_label": "R3",
-        "power": 23886922,
-        "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png"
-      }
-    },
     {
       "date": "2026-12-25",
       "weekday": "Freitag",
@@ -246,7 +223,7 @@
         "uid": "376428044560",
         "nick_name": "DoctorLeashem",
         "rank_label": "R3",
-        "power": 23227049,
+        "power": 23230345,
         "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90002.png"
       }
     },
@@ -261,7 +238,7 @@
         "uid": "274708046096",
         "nick_name": "Chriss09385",
         "rank_label": "R4 · Militarist",
-        "power": 58594069,
+        "power": 57333290,
         "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png"
       }
     },
@@ -275,7 +252,7 @@
         "uid": "274428543248",
         "nick_name": "BenKnobi",
         "rank_label": "R3",
-        "power": 29665095,
+        "power": 29218829,
         "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png"
       }
     },
@@ -289,7 +266,7 @@
         "uid": "272920011024",
         "nick_name": "BilboBaggins79",
         "rank_label": "R3",
-        "power": 23388611,
+        "power": 21084038,
         "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png"
       }
     },
@@ -304,8 +281,22 @@
         "uid": "275013198096",
         "nick_name": "Alatar",
         "rank_label": "R4 · Overseer",
-        "power": 64272533,
+        "power": 59170874,
         "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_275013198096_1795639625931.jpg"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "weekday": "Mittwoch",
+      "allowed_ranks": [
+        3
+      ],
+      "driver": {
+        "uid": "543269355792",
+        "nick_name": "MiniAka",
+        "rank_label": "R3",
+        "power": 11908517,
+        "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90002.png"
       }
     }
   ]
