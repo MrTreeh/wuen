@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-27",
-  "weekday": "Sonntag",
-  "updated_at": "2026-12-27T00:30:47+01:00",
+  "date": "2026-12-28",
+  "weekday": "Montag",
+  "updated_at": "2026-12-28T00:56:00+01:00",
   "allowed_ranks": [
     3
   ],
   "driver": {
-    "uid": "543269355792",
-    "nick_name": "MiniAka",
+    "uid": "274802835728",
+    "nick_name": "mostlyharmless",
     "rank_label": "R3",
-    "power": 12431108,
-    "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90002.png"
+    "power": 24020523,
+    "avatar_url": "https://phs-image.globallap.com/ASTC6_274802835728_1786308754351.jpg"
   },
   "candidates": [
     {
@@ -28,7 +28,7 @@
       "rank_label": "R4",
       "counter": 1,
       "last_driven": "2026-12-06",
-      "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_274889400592_1797865582780.jpg",
+      "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_274889400592_1795895724340.jpg",
       "eligible_today": false
     },
     {
@@ -39,15 +39,6 @@
       "last_driven": "2026-12-08",
       "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_273274650896_1795556717591.jpg",
       "eligible_today": false
-    },
-    {
-      "uid": "274802835728",
-      "nick_name": "mostlyharmless",
-      "rank_label": "R3",
-      "counter": 1,
-      "last_driven": "2026-12-10",
-      "avatar_url": "https://phs-image.globallap.com/ASTC6_274802835728_1786308754351.jpg",
-      "eligible_today": true
     },
     {
       "uid": "274858336528",
@@ -118,7 +109,7 @@
       "rank_label": "R3",
       "counter": 2,
       "last_driven": "2026-12-18",
-      "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90001.png",
+      "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_274880651536_1798375644997.jpg",
       "eligible_today": true
     },
     {
@@ -192,23 +183,18 @@
       "last_driven": "2026-12-27",
       "avatar_url": "https://api.lastasylumtracker.com/static/avatars/head_90002.png",
       "eligible_today": true
+    },
+    {
+      "uid": "274802835728",
+      "nick_name": "mostlyharmless",
+      "rank_label": "R3",
+      "counter": 2,
+      "last_driven": "2026-12-28",
+      "avatar_url": "https://phs-image.globallap.com/ASTC6_274802835728_1786308754351.jpg",
+      "eligible_today": true
     }
   ],
   "preview": [
-    {
-      "date": "2026-12-28",
-      "weekday": "Montag",
-      "allowed_ranks": [
-        3
-      ],
-      "driver": {
-        "uid": "274802835728",
-        "nick_name": "mostlyharmless",
-        "rank_label": "R3",
-        "power": 24020523,
-        "avatar_url": "https://phs-image.globallap.com/ASTC6_274802835728_1786308754351.jpg"
-      }
-    },
     {
       "date": "2026-12-29",
       "weekday": "Dienstag",
@@ -278,7 +264,21 @@
         "nick_name": "JeLo123",
         "rank_label": "R4",
         "power": 35948052,
-        "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_274889400592_1797865582780.jpg"
+        "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_274889400592_1795895724340.jpg"
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "weekday": "Sonntag",
+      "allowed_ranks": [
+        3
+      ],
+      "driver": {
+        "uid": "272952475920",
+        "nick_name": "LunnaD",
+        "rank_label": "R3",
+        "power": 47006539,
+        "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_272952475920_1795545672003.jpg"
       }
     }
   ]
