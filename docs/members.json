@@ -35,7 +35,7 @@
     "rank": 3,
     "rank_label": "R3",
     "power": 47006539,
-    "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_272952475920_1798480322811.jpg",
+    "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_272952475920_1798490830424.jpg",
     "counter": 2,
     "last_driven": "2026-12-15"
   },
@@ -156,8 +156,8 @@
     "rank_label": "R3",
     "power": 24404991,
     "avatar_url": "https://phs-image.globallap.com/ASTC6_274858336528_1788372886517.jpg",
-    "counter": 1,
-    "last_driven": "2026-12-23"
+    "counter": 2,
+    "last_driven": "2026-12-30"
   },
   {
     "uid": "274802835728",
@@ -250,6 +250,16 @@
     "last_driven": null
   },
   {
+    "uid": "274431811856",
+    "nick_name": "coach256",
+    "rank": 0,
+    "rank_label": "",
+    "power": 9511736,
+    "avatar_url": "/static/avatars/head_90001.png",
+    "counter": 0,
+    "last_driven": null
+  },
+  {
     "uid": "481438204176",
     "nick_name": "Mikiriki",
     "rank": 1,
@@ -295,6 +305,16 @@
     "rank": 1,
     "rank_label": "R1",
     "power": 3116994,
+    "avatar_url": "/static/avatars/head_90001.png",
+    "counter": 0,
+    "last_driven": null
+  },
+  {
+    "uid": "274565734672",
+    "nick_name": "Doctor4PHrQbue",
+    "rank": 0,
+    "rank_label": "",
+    "power": 2884220,
     "avatar_url": "/static/avatars/head_90001.png",
     "counter": 0,
     "last_driven": null
